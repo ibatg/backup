@@ -1,0 +1,27 @@
+[core]
+name: Namonin
+maxHp: 4500
+mass:9999999
+radius:12
+price:500
+
+[graphics]
+image: null.png
+
+[attack]
+canAttack: true
+canAttackFlyingUnits: true
+canAttackLandUnits: true
+canAttackUnderwaterUnits: true
+
+[turret_1]
+x:
+y:
+
+[projectile_1]
+directDamage: 100
+life: 0
+instant: true
+
+[movement]
+movementType: none

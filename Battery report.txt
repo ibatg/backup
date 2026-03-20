@@ -1,0 +1,26 @@
+powercfg /batteryreport
+
+
+[core]
+maxHp: 500
+damage: 70
+shield: 700
+selfRegenRate: 5.5
+
+[action_triggerSpawn]
+autoTrigger:true
+fireTurretAtGroundX: 1
+
+Card: 4665849506248002
+
+5 Star Charaters that i own in the account: Kafka, Yunli, Dr Ratio, Clara, Archeron E1, Ruan Mei, Robin, Silver Wolf, Aventurine, Bronya E1, Yanqing E1, Seele, Blade, Bailu, Himeko, Welt, Lingsha, The Herta, Boothill, Gepard.
+
+
+
+5 Star Light Comes that i own in my account: Along the Passing Shore, Eternal Calculus S5, In the Name of the World, In the Night, Into the Unreachable Veil, On the Fall of an Aeon, Past Self in Mirror, Something Irreplaceable, Texture of Memories, The Battle Isn't Over S2, The Unreachable Side, Time Waits for No One
+
+
+
+Trailblazer Rank: 70
+
+

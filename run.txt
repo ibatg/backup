@@ -1,0 +1,14 @@
+npm start
+
+mvn spring-boot:run
+
+npm run build-css
+
+Admin123@
+
+
+UI/UX:
+- Bối cảnh và người dùng
+- chân dung
+- biểu đồ thấu cảm
+- hành trình người dùng
